@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <style>
+        .box{
+            width: 100px;
+            height: 100px;
+            display: inline-block;
+            margin: 8px;
+            color: rgb(12,234,123);
+        }
+    </style>
+  </head>
+  <body>
+  <h1 id="rgb"></h1>
+    <p id="msg"></p>
+    <div class="meta">
+      <div>ქულა: <span id="score">10</span></div>
+      <div>დონე: <span id="level">Easy</span></div>
+    </div>
+    <div id="grid"></div>
+
+    <div id="popup">
+      <div id="popup-box">
+        <p id="popup-msg"></p>
+        <button onclick="restartGame()">თავიდან</button>
+      </div>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
